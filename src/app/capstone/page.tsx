@@ -367,7 +367,7 @@ export default async function CapstonePage() {
           {otherLow.toLocaleString("en-US")} to {otherHigh.toLocaleString("en-US")}. If both shops had the same quarter,{" "}
           {chosen.label} would still come out ahead only {beats} times in 100. I am choosing it because it is safer, not
           because it always wins. The part I trust least is Shop 1 on days you are there. I only have {thinDays} of those
-          days. If you work there a few more weeks, I would know whether those days were a fluke, and that could change
+          days. If you work there a few more weeks, I would see whether those days were just unusual. That could change
           my mind. If you were okay with missing the target more than 10 times in 100, I would look at {other.label}{" "}
           again, because its good quarters are higher.
         </p>
