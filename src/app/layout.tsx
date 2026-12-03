@@ -51,6 +51,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <Link href="/causality" className="transition hover:text-accent">
                 Causality
               </Link>
+              <Link href="/capstone" className="transition hover:text-accent">
+                Capstone
+              </Link>
             </nav>
           </div>
         </header>
