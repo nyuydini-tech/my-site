@@ -22,7 +22,7 @@ export const profile = {
   email: "nyuydini@udel.edu",
 
   /** Where you're from. Shows on your roster card and /about. */
-  hometown: "Newark, Delaware",
+  hometown: "Yaounde, Cameroon",
 
   /**
    * 2 to 4 fun facts (the grader checks the count!). Real ones: they're
@@ -31,6 +31,7 @@ export const profile = {
   funFacts: [
     "I played tennis and golf",
     "I am a  2x youth delegate at the World Bank Group Youth Summit",
+    "My first language is French",
   ],
 
   /** One decision you're proud of, in a sentence. */
