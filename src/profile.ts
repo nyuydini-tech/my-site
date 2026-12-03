@@ -29,7 +29,7 @@ export const profile = {
    * how classmates find something to say hello about.
    */
   funFacts: [
-    "I play tennis",
+    "I played tennis and golf",
     "I am a  2x youth delegate at the World Bank Group Youth Summit",
   ],
 
@@ -66,4 +66,7 @@ export const profile = {
    * Example: "https://github.com/your-username/your-repo"
    */
   repoUrl: "https://github.com/nyuydini-tech/my-site",
+
+  /** Shown on /about. Not a course API field. */
+  linkedinUrl: "https://www.linkedin.com/in/nyuydini-ornella/",
 };

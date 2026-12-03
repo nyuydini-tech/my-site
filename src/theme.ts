@@ -13,7 +13,7 @@
  * One word from: "regatta" | "dune" | "orchard" | "noir"
  * (Or invent your own: copy a palette below, change the colors, name it.)
  */
-export const paletteChoice = "regatta";
+export const paletteChoice = "blush";
 
 /** ── 2. Pick your font pairing ─────────────────────────────────────────
  * One word from: "editorial" | "geometric" | "classic"
@@ -27,7 +27,7 @@ export const fontChoice = "editorial";
  * Set to any CSS color (e.g. "#c2410c" or "rebeccapurple") to replace the
  * palette's accent with your own. Leave as null to use the palette's.
  */
-export const accentOverride: string | null = null;
+export const accentOverride = "#6b1d36";
 
 // ───────────────────────────────────────────────────────────────────────
 // The palettes. Each is a complete, coherent scheme with accessible
@@ -80,6 +80,26 @@ export const PALETTES: Record<string, Palette> = {
     muted: "#5d705b",
     line: "#dde5d8",
     accent: "#3a6b35",
+    accentInk: "#ffffff",
+  },
+  /** Baby pink paper and burgundy type. */
+  blush: {
+    paper: "#fff5f8",
+    surface: "#fffafc",
+    ink: "#6b1d36",
+    muted: "#a05670",
+    line: "#f8dce6",
+    accent: "#6b1d36",
+    accentInk: "#fff7fa",
+  },
+  /** Warm parchment and burnt orange — not a stock course palette. */
+  ember: {
+    paper: "#f7f1ea",
+    surface: "#fffaf5",
+    ink: "#241c18",
+    muted: "#74645a",
+    line: "#e6d6c8",
+    accent: "#c2410c",
     accentInk: "#ffffff",
   },
   /** Near-black with a hot accent — gallery at night. */

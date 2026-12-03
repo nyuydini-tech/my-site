@@ -22,6 +22,16 @@ export default function AboutPage() {
           <p className="mt-2 text-lg text-muted">
             From <span className="font-semibold text-ink">{profile.hometown}</span>
           </p>
+          <p className="mt-3">
+            <a
+              href={profile.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-accent hover:underline"
+            >
+              My LinkedIn
+            </a>
+          </p>
           <p className="mt-5 max-w-prose">{profile.bio}</p>
         </div>
       </div>
